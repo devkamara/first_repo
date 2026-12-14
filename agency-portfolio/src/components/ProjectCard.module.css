@@ -1,0 +1,73 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 88px;
+  padding: 0.5rem;
+  border-bottom: 1px solid #dddddd;
+  background: #ffffff;
+  text-align: left;
+}
+
+.card:last-child {
+  border-bottom: 0;
+}
+
+.body {
+  min-width: 0;
+  padding: 0.35rem 0;
+}
+
+.body h3 {
+  margin: 0 0 0.15rem;
+  color: #222222;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.body p {
+  color: #555555;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.deleteButton {
+  position: relative;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  margin-right: 0.4rem;
+  border: 1px solid #888888;
+  border-radius: 5px;
+  background: #f7f7f7;
+  cursor: pointer;
+}
+
+.deleteButton::before,
+.deleteButton::after {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 22px;
+  width: 1px;
+  height: 26px;
+  background: #555555;
+}
+
+.deleteButton::before {
+  transform: rotate(45deg);
+}
+
+.deleteButton::after {
+  transform: rotate(-45deg);
+}
+
+.deleteButton:hover {
+  background: #eaeaea;
+}
+
+.deleteButton:focus-visible,
+.add-project-form button:focus-visible {
+  outline: 2px solid #444444;
+  outline-offset: 2px;
+}
