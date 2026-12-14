@@ -18,4 +18,10 @@ export default defineConfig([
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
   },
+  {
+    files: ['src/__mocks__/**/*.js'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
 ])
