@@ -1,0 +1,86 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "GG Signature Structured Tote",
+      "description": "Spacious everyday leather carryall with brushed gold hardware, interior zip divider, and detachable shoulder strap.",
+      "collection": "Everyday Luxe",
+      "price": 18500,
+      "stock": 14,
+      "image": "/images/handbag_1.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "GG Quilted Chain Crossbody",
+      "description": "Compact diamond-quilted evening bag featuring a sliding chain strap and magnetic turn-lock closure.",
+      "collection": "Evening Edit",
+      "price": 14200,
+      "stock": 8,
+      "image": "/images/handbag_2.jpeg"
+    },
+    {
+      "id": "3",
+      "name": "GG Woven Raffia Bucket Bag",
+      "description": "Hand-woven silhouette with drawstring suede lining and top leather handle.",
+      "collection": "Resort Capsule",
+      "price": 11500,
+      "stock": 22,
+      "image": "/images/handbag_3.jpeg"
+    },
+    {
+      "id": "4",
+      "name": "GG Mini Top-Handle Satchel",
+      "description": "Structured mini silhouette crafted in smooth calfskin with a polished top handle and crossbody strap.",
+      "collection": "Signature Classics",
+      "price": 16800,
+      "stock": 11,
+      "image": "/images/handbag_4.jpg"
+    },
+    {
+      "id": "5",
+      "name": "GG Crescent Shoulder Bag",
+      "description": "Sleek 90s-inspired curved shoulder bag with an adjustable leather strap and suede interior.",
+      "collection": "Modern Minimal",
+      "price": 13400,
+      "stock": 19,
+      "image": "/images/handbag_5.jpeg"
+    },
+    {
+      "id": "6",
+      "name": "GG Velvet Pearl Clutch",
+      "description": "Plush evening clutch finished with a faux-pearl clasp and detachable delicate gold chain.",
+      "collection": "Evening Edit",
+      "price": 9800,
+      "stock": 6,
+      "image": "/images/handbag_6.jpeg"
+    },
+    {
+      "id": "7",
+      "name": "GG Oversized Travel Weekender",
+      "description": "Roomy pebbled-leather duffel with reinforced base studs and trolley sleeve for effortless getaways.",
+      "collection": "Resort Capsule",
+      "price": 24500,
+      "stock": 5,
+      "image": "/images/handbag_7.jpeg"
+    },
+    {
+      "id": "8",
+      "name": "GG Saddle Flap Bag",
+      "description": "Equestrian-inspired curved flap bag with contrast stitching and antique brass buckle detailing.",
+      "collection": "Signature Classics",
+      "price": 15900,
+      "stock": 16,
+      "image": "/images/handbag_2.jpeg"
+    },
+    {
+      "name": "Sling Bag",
+      "description": "A small bag for everyday use",
+      "collection": "Everyday Luxe",
+      "price": 2000,
+      "stock": 10,
+      "image": "https://www.unsplash.com",
+      "id": "8sBzdEQumQE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
